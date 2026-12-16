@@ -2,7 +2,7 @@
 
 This is my **first project** created during the **Codecademy Front-End Developer** course.
 
-A beautiful, interactive, and practical web development cheat sheet to help reinforce and quickly reference core HTML and CSS concepts.
+This project marks the start of my journey into full-stack development and strengthens my foundation in HTML, CSS, and JavaScript.
 
 ## ✨ Features
 
