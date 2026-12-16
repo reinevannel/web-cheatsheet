@@ -43,5 +43,6 @@ A beautiful, interactive, and practical web development cheat sheet to help rein
 
 🦋 Reine Vannel Studio  
 UX Designer & Front-End Developer  
+https://www.reinevannel.com/
 
 **Created with ❤️ — during my Front-End Developer courses on Codecademy.**
