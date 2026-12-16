@@ -367,6 +367,11 @@
         box-shadow: 0 10px 15px -3px rgb(59 130 246 / 0.35);
     }
 
+    .dark .tabs button.active {
+        background: #2563eb;
+        border-color: #2563eb;
+    }
+
     /* Optional active indicator */
     .tabs button.active::after {
         content: '';
