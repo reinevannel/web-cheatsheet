@@ -1,5 +1,5 @@
 // =============================================
-// MarieReine Studio - HTML & CSS Cheat Sheet
+// REINEVANNEL Studio - HTML, CSS & JavaScript Cheat Sheet
 // =============================================
 
 document.addEventListener('DOMContentLoaded', () => {
